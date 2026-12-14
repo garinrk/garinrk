@@ -4,12 +4,13 @@ UI engineer in the video game industry, based in Minnesota. I build game
 interfaces in C++ with Unreal Engine 5 (UMG) and NoesisGUI, and I write iOS
 apps in Swift and SwiftUI as a hobby.
 
-**Open to remote roles in games UI engineering.**
+**Open to remote roles in games UI engineering.** [Resume (PDF)](https://github.com/garinrk/garinrk/blob/main/resume.pdf)
 
 ## What I do
 
 - **Game UI:** C++, Unreal Engine 5 / UMG, NoesisGUI
-- **Games I've worked on:** Halo Infinite, Tomb Raider: Catalyst, Legacy of Atlantis
+- **Games I've worked on:** Tomb Raider: Legacy of Atlantis, Tomb Raider: Catalyst,
+  Halo Infinite (multiplayer), Transformers: Reactivate
 - **On the side:** iOS apps in Swift, SwiftUI and SwiftData
 
 ## Featured project
@@ -33,5 +34,6 @@ one page and an entry on the other. Built with SwiftUI and SwiftData.
 
 ## Find me
 
+- Resume: [resume.pdf](https://github.com/garinrk/garinrk/blob/main/resume.pdf)
 - Website: [garinrk.com](https://garinrk.com)
 - LinkedIn: [linkedin.com/in/garinrk](https://www.linkedin.com/in/garinrk/)
