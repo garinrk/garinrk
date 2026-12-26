@@ -1,4 +1,4 @@
-# Garin RK Richards
+# Garin Richards
 
 UI engineer in the video game industry, based in Minnesota. I build game
 interfaces in C++ with Unreal Engine 5 (UMG) and NoesisGUI, and I write iOS
